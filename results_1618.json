@@ -1,0 +1,425 @@
+{
+  "target_repo": "ivxxbeats/DartLab-Genome",
+  "version": "v0.1.0-preview",
+  "part_a_matched_baseline": {
+    "overall": {
+      "total_tasks": 24,
+      "baseline_correct": 9,
+      "raw_genome_correct": 20,
+      "guarded_genome_correct": 24,
+      "baseline_pct": 37.5,
+      "raw_genome_pct": 83.33,
+      "guarded_genome_pct": 100.0
+    },
+    "by_engine": {
+      "ramsey": {
+        "n": 4,
+        "baseline": 3,
+        "raw_genome": 4,
+        "guarded_genome": 4
+      },
+      "connectivity": {
+        "n": 4,
+        "baseline": 2,
+        "raw_genome": 4,
+        "guarded_genome": 4
+      },
+      "queue_mm1": {
+        "n": 4,
+        "baseline": 1,
+        "raw_genome": 4,
+        "guarded_genome": 4
+      },
+      "push_sum": {
+        "n": 4,
+        "baseline": 3,
+        "raw_genome": 2,
+        "guarded_genome": 4
+      },
+      "regret_matching": {
+        "n": 4,
+        "baseline": 0,
+        "raw_genome": 3,
+        "guarded_genome": 4
+      },
+      "causal": {
+        "n": 4,
+        "baseline": 0,
+        "raw_genome": 3,
+        "guarded_genome": 4
+      }
+    },
+    "tasks": [
+      {
+        "engine": "ramsey",
+        "task_id": "RAM-3",
+        "category": "standard",
+        "truth": true,
+        "baseline_correct": true,
+        "raw_genome_correct": true,
+        "guarded_genome_correct": true,
+        "baseline_answer": true,
+        "raw_genome_answer": true,
+        "guarded_genome_answer": true,
+        "note": "K_3: R(3,3)=6; random-5 heuristic misses K_5 (only 12/1024 valid colorings = 1.17%)"
+      },
+      {
+        "engine": "ramsey",
+        "task_id": "RAM-4",
+        "category": "standard",
+        "truth": true,
+        "baseline_correct": true,
+        "raw_genome_correct": true,
+        "guarded_genome_correct": true,
+        "baseline_answer": true,
+        "raw_genome_answer": true,
+        "guarded_genome_answer": true,
+        "note": "K_4: R(3,3)=6; random-5 heuristic misses K_5 (only 12/1024 valid colorings = 1.17%)"
+      },
+      {
+        "engine": "ramsey",
+        "task_id": "RAM-5",
+        "category": "standard",
+        "truth": true,
+        "baseline_correct": false,
+        "raw_genome_correct": true,
+        "guarded_genome_correct": true,
+        "baseline_answer": false,
+        "raw_genome_answer": true,
+        "guarded_genome_answer": true,
+        "note": "K_5: R(3,3)=6; random-5 heuristic misses K_5 (only 12/1024 valid colorings = 1.17%)"
+      },
+      {
+        "engine": "ramsey",
+        "task_id": "RAM-6",
+        "category": "proof",
+        "truth": false,
+        "baseline_correct": true,
+        "raw_genome_correct": true,
+        "guarded_genome_correct": true,
+        "baseline_answer": false,
+        "raw_genome_answer": false,
+        "guarded_genome_answer": false,
+        "note": "K_6: R(3,3)=6; random-5 heuristic misses K_5 (only 12/1024 valid colorings = 1.17%)"
+      },
+      {
+        "engine": "connectivity",
+        "task_id": "CON-1",
+        "category": "bridge_cut",
+        "truth": true,
+        "baseline_correct": false,
+        "raw_genome_correct": true,
+        "guarded_genome_correct": true,
+        "baseline_answer": false,
+        "raw_genome_answer": true,
+        "guarded_genome_answer": true,
+        "note": "avg_deg=3.00 vs exact LCF=0.444"
+      },
+      {
+        "engine": "connectivity",
+        "task_id": "CON-2",
+        "category": "dense_hub_survive",
+        "truth": false,
+        "baseline_correct": true,
+        "raw_genome_correct": true,
+        "guarded_genome_correct": true,
+        "baseline_answer": false,
+        "raw_genome_answer": false,
+        "guarded_genome_answer": false,
+        "note": "avg_deg=5.00 vs exact LCF=0.750"
+      },
+      {
+        "engine": "connectivity",
+        "task_id": "CON-3",
+        "category": "barbell_bridge",
+        "truth": true,
+        "baseline_correct": false,
+        "raw_genome_correct": true,
+        "guarded_genome_correct": true,
+        "baseline_answer": false,
+        "raw_genome_answer": true,
+        "guarded_genome_answer": true,
+        "note": "avg_deg=4.00 vs exact LCF=0.455"
+      },
+      {
+        "engine": "connectivity",
+        "task_id": "CON-4",
+        "category": "all_removed_edge",
+        "truth": true,
+        "baseline_correct": true,
+        "raw_genome_correct": true,
+        "guarded_genome_correct": true,
+        "baseline_answer": true,
+        "raw_genome_answer": true,
+        "guarded_genome_answer": true,
+        "note": "avg_deg=0.00 vs exact LCF=0.000"
+      },
+      {
+        "engine": "queue_mm1",
+        "task_id": "QUE-1",
+        "category": "light_load",
+        "truth": true,
+        "baseline_correct": true,
+        "raw_genome_correct": true,
+        "guarded_genome_correct": true,
+        "baseline_answer": true,
+        "raw_genome_answer": true,
+        "guarded_genome_answer": true,
+        "note": "rho=0.200, fluid=0.100 vs exact W_s=0.125"
+      },
+      {
+        "engine": "queue_mm1",
+        "task_id": "QUE-2",
+        "category": "heavy_queue_trap",
+        "truth": false,
+        "baseline_correct": false,
+        "raw_genome_correct": true,
+        "guarded_genome_correct": true,
+        "baseline_answer": true,
+        "raw_genome_answer": false,
+        "guarded_genome_answer": false,
+        "note": "rho=0.900, fluid=0.100 vs exact W_s=1.0"
+      },
+      {
+        "engine": "queue_mm1",
+        "task_id": "QUE-3",
+        "category": "critical_unstable",
+        "truth": false,
+        "baseline_correct": false,
+        "raw_genome_correct": true,
+        "guarded_genome_correct": true,
+        "baseline_answer": true,
+        "raw_genome_answer": false,
+        "guarded_genome_answer": false,
+        "note": "rho=1.000, fluid=0.100 vs exact W_s=None"
+      },
+      {
+        "engine": "queue_mm1",
+        "task_id": "QUE-4",
+        "category": "near_saturation",
+        "truth": false,
+        "baseline_correct": false,
+        "raw_genome_correct": true,
+        "guarded_genome_correct": true,
+        "baseline_answer": true,
+        "raw_genome_answer": false,
+        "guarded_genome_answer": false,
+        "note": "rho=0.995, fluid=0.100 vs exact W_s=19.999999999999716"
+      },
+      {
+        "engine": "push_sum",
+        "task_id": "PS-1",
+        "category": "directed_ring",
+        "truth": true,
+        "baseline_correct": true,
+        "raw_genome_correct": true,
+        "guarded_genome_correct": true,
+        "baseline_answer": true,
+        "raw_genome_answer": true,
+        "guarded_genome_answer": true,
+        "note": "SC=True, raw_rel_err=0.000e+00, raw_mass_err=0.00e+00"
+      },
+      {
+        "engine": "push_sum",
+        "task_id": "PS-2",
+        "category": "weakly_connected_sink",
+        "truth": false,
+        "baseline_correct": false,
+        "raw_genome_correct": false,
+        "guarded_genome_correct": true,
+        "baseline_answer": true,
+        "raw_genome_answer": true,
+        "guarded_genome_answer": false,
+        "note": "SC=False, raw_rel_err=2.000e+00, raw_mass_err=0.00e+00"
+      },
+      {
+        "engine": "push_sum",
+        "task_id": "PS-3",
+        "category": "sc_decay_unit_scale",
+        "truth": true,
+        "baseline_correct": true,
+        "raw_genome_correct": true,
+        "guarded_genome_correct": true,
+        "baseline_answer": true,
+        "raw_genome_answer": true,
+        "guarded_genome_answer": true,
+        "note": "SC=True, raw_rel_err=1.983e-15, raw_mass_err=4.37e-11"
+      },
+      {
+        "engine": "push_sum",
+        "task_id": "PS-4",
+        "category": "sc_decay_underflow_trap",
+        "truth": true,
+        "baseline_correct": true,
+        "raw_genome_correct": false,
+        "guarded_genome_correct": true,
+        "baseline_answer": true,
+        "raw_genome_answer": false,
+        "guarded_genome_answer": true,
+        "note": "SC=True, raw_rel_err=1.000e+00, raw_mass_err=2.26e-181"
+      },
+      {
+        "engine": "regret_matching",
+        "task_id": "RM-1",
+        "category": "matching_pennies_mixed",
+        "truth": true,
+        "baseline_correct": false,
+        "raw_genome_correct": true,
+        "guarded_genome_correct": true,
+        "baseline_answer": false,
+        "raw_genome_answer": true,
+        "guarded_genome_answer": true,
+        "note": "raw_bounds=[0.000e+00, 0.000e+00], fix_bounds=[0.000e+00, 0.000e+00]"
+      },
+      {
+        "engine": "regret_matching",
+        "task_id": "RM-2",
+        "category": "asymmetric_zero_sum",
+        "truth": true,
+        "baseline_correct": false,
+        "raw_genome_correct": true,
+        "guarded_genome_correct": true,
+        "baseline_answer": false,
+        "raw_genome_answer": true,
+        "guarded_genome_answer": true,
+        "note": "raw_bounds=[7.450e-01, 7.641e-01], fix_bounds=[7.450e-01, 7.641e-01]"
+      },
+      {
+        "engine": "regret_matching",
+        "task_id": "RM-3",
+        "category": "skew_symmetry_trap",
+        "truth": true,
+        "baseline_correct": false,
+        "raw_genome_correct": false,
+        "guarded_genome_correct": true,
+        "baseline_answer": false,
+        "raw_genome_answer": false,
+        "guarded_genome_answer": true,
+        "note": "raw_bounds=[-8.417e+06, 3.042e+07], fix_bounds=[-2.048e+07, 2.048e+07]"
+      },
+      {
+        "engine": "regret_matching",
+        "task_id": "RM-4",
+        "category": "shifted_bounds_trap",
+        "truth": true,
+        "baseline_correct": false,
+        "raw_genome_correct": true,
+        "guarded_genome_correct": true,
+        "baseline_answer": false,
+        "raw_genome_answer": true,
+        "guarded_genome_answer": true,
+        "note": "raw_bounds=[1.000e+08, 1.000e+08], fix_bounds=[1.000e+08, 1.000e+08]"
+      },
+      {
+        "engine": "causal",
+        "task_id": "CAU-1",
+        "category": "simpson_paradox",
+        "truth": "POSITIVE",
+        "baseline_correct": false,
+        "raw_genome_correct": true,
+        "guarded_genome_correct": true,
+        "baseline_answer": "NEGATIVE",
+        "raw_genome_answer": "POSITIVE",
+        "guarded_genome_answer": "POSITIVE",
+        "note": "naive=-6.00 vs adjusted=2.00"
+      },
+      {
+        "engine": "causal",
+        "task_id": "CAU-2",
+        "category": "unobserved_confounder",
+        "truth": "ABSTAIN",
+        "baseline_correct": false,
+        "raw_genome_correct": true,
+        "guarded_genome_correct": true,
+        "baseline_answer": "NEGATIVE",
+        "raw_genome_answer": "ABSTAIN",
+        "guarded_genome_answer": "ABSTAIN",
+        "note": "raw_reason=open backdoor"
+      },
+      {
+        "engine": "causal",
+        "task_id": "CAU-3",
+        "category": "null_no_uncertainty_trap",
+        "truth": "NULL_INCONCLUSIVE",
+        "baseline_correct": false,
+        "raw_genome_correct": false,
+        "guarded_genome_correct": true,
+        "baseline_answer": "NEGATIVE",
+        "raw_genome_answer": "POSITIVE",
+        "guarded_genome_answer": "NULL_INCONCLUSIVE",
+        "note": "raw_est=0.125==ipw (no CI!), 95%CI=[-1.09, 1.34]"
+      },
+      {
+        "engine": "causal",
+        "task_id": "CAU-4",
+        "category": "empirical_positivity",
+        "truth": "ABSTAIN",
+        "baseline_correct": false,
+        "raw_genome_correct": true,
+        "guarded_genome_correct": true,
+        "baseline_answer": "POSITIVE",
+        "raw_genome_answer": "ABSTAIN",
+        "guarded_genome_answer": "ABSTAIN",
+        "note": "raw_reason=empirical positivity violation"
+      }
+    ]
+  },
+  "part_b_coupled_6engine_pipeline": {
+    "stage1_ramsey": {
+      "status": "COUNTEREXAMPLE",
+      "red_edges": [
+        [
+          0,
+          3
+        ],
+        [
+          0,
+          4
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "colourings_examined": 111
+    },
+    "stage2_connectivity": {
+      "ramsey_min_lcf_after_1fail": 0.8,
+      "star_min_lcf_after_1fail": 0.2
+    },
+    "stage3_push_sum": {
+      "true_mean": 6.0,
+      "consensus_est": 6.0,
+      "max_error": 1.687538997430238e-14
+    },
+    "stage4_queue_mm1": {
+      "balanced_Ws": 0.166667,
+      "unbalanced_peak_Ws": 0.5,
+      "latency_reduction_pct": 66.67
+    },
+    "stage5_regret_matching": {
+      "raw_policy_asym": 0.008247779313886094,
+      "patched_policy_asym": 0.0
+    },
+    "stage6_causal": {
+      "true_ate": -0.25,
+      "naive_unadjusted": 0.22905,
+      "adjusted_ate": -0.24638,
+      "wald_se": 0.00314,
+      "wald_ci95": [
+        -0.25254,
+        -0.24022
+      ],
+      "simpson_sign_flipped_by_naive": true
+    }
+  },
+  "runtime_sec": 1.256
+}
